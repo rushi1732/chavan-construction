@@ -9,6 +9,8 @@ projects.html
 contact.html
 post-*.css
 *.cjs
-*.png
-*.jpg
 screenshots/
+*.png
+about-test.jpg
+!public/logo.jpg
+!src/assets/logo.jpg

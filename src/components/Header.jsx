@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
 import { TopBarSlider } from './TopBarSlider';
+import logoImg from '../assets/logo.jpg';
 
 export const Header = ({ currentPage, setCurrentPage, onOpenQuote }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -21,30 +22,21 @@ export const Header = ({ currentPage, setCurrentPage, onOpenQuote }) => {
 
   return (
     <header className="w-full z-50 sticky top-0 shadow-sm bg-white">
-      {/* Top Bar with Slide Animation (Carousel & Continuous Marquee) */}
+      {/* Top Bar with Slide Animation */}
       <TopBarSlider />
 
       {/* Main Navbar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-4 flex items-center justify-between">
-        {/* Brand Logo */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-3 sm:py-3.5 flex items-center justify-between">
+        {/* Official Brand Logo */}
         <div 
           onClick={() => handleNavClick('home')}
-          className="cursor-pointer flex items-center gap-3 select-none"
+          className="cursor-pointer flex items-center select-none"
         >
-          {/* Construction Icon Mark */}
-          <div className="w-10 h-10 bg-brand-orange flex items-center justify-center rounded-none shadow-sm">
-            <svg className="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-              <path strokeLinecap="square" strokeLinejoin="miter" d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1m4 0h1M9 14h1m4 0h1M9 18h1m4 0h1" />
-            </svg>
-          </div>
-          <div>
-            <div className="font-heading font-black text-2xl tracking-wider text-[#1a1a1a] leading-none">
-              CHAVAN
-            </div>
-            <div className="font-heading font-semibold text-[10px] tracking-[0.25em] text-brand-orange uppercase leading-tight mt-0.5">
-              CONSTRUCTION
-            </div>
-          </div>
+          <img 
+            src={logoImg} 
+            alt="Chavan Construction - Civil Engg & Govt. Contractor" 
+            className="h-12 sm:h-14 md:h-16 w-auto object-contain hover:opacity-95 transition-opacity"
+          />
         </div>
 
         {/* Desktop Nav Links */}

@@ -1,6 +1,6 @@
 export const siteData = {
   name: "Chavan Construction",
-  tagline: "Where We Build Your Visions",
+  tagline: "Civil Engg & Govt. Contractor",
   phone: "+91 123-456-7890",
   phoneDisplay: "91 123-456-7890",
   phoneAlt: "(002) 123-4567",
