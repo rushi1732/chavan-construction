@@ -45,3 +45,23 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #e04e0b;
 }
+
+/* Continuous Marquee Ticker Keyframes */
+@keyframes continuous-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-continuous-marquee {
+  display: flex;
+  width: max-content;
+  animation: continuous-marquee 28s linear infinite;
+}
+
+.animate-continuous-marquee:hover {
+  animation-play-state: paused;
+}
