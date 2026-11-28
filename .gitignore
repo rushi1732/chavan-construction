@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+template.html
+about.html
+services.html
+projects.html
+contact.html
+post-*.css
+*.cjs
+*.png
+*.jpg
+screenshots/
